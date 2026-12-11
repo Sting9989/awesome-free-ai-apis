@@ -3,7 +3,7 @@
 <a href="https://github.com/RitOnchain/awesome-free-ai-apis">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="Awesome Free AI APIs: every free LLM API key worth having, verified, with Claude Code setups" src="assets/banner-light.png" width="100%">
+    <img alt="Awesome Free AI APIs：所有值得拥有的免费 LLM API 密钥，逐一核实，附 Claude Code 配置" src="assets/banner-light.png" width="100%">
   </picture>
 </a>
 
@@ -22,200 +22,200 @@
 [![Learn the maths](https://img.shields.io/badge/Learn_the_maths-hft.md-1f7a5a?style=for-the-badge)](https://hft.md)
 [![Claude Code tools](https://img.shields.io/badge/Claude_Code_tools-quants.md-2b4c7e?style=for-the-badge)](https://quants.md)
 
-**[🔑 Providers](providers/README.md)** &nbsp;·&nbsp;
-**[🧠 Models](models/README.md)** &nbsp;·&nbsp;
+**[🔑 服务商](providers/README.md)** &nbsp;·&nbsp;
+**[🧠 模型](models/README.md)** &nbsp;·&nbsp;
 **[🤖 Claude Code](guides/claude-code-with-free-models.md)** &nbsp;·&nbsp;
-**[🚀 Quickstart](guides/quickstart.md)** &nbsp;·&nbsp;
-**[🔁 Failover](guides/failover-and-rate-limits.md)** &nbsp;·&nbsp;
-**[💻 Local](local/README.md)** &nbsp;·&nbsp;
-**[🪦 Graveyard](changelog/graveyard.md)**
+**[🚀 快速上手](guides/quickstart.md)** &nbsp;·&nbsp;
+**[🔁 故障切换](guides/failover-and-rate-limits.md)** &nbsp;·&nbsp;
+**[💻 本地运行](local/README.md)** &nbsp;·&nbsp;
+**[🪦 墓园](changelog/graveyard.md)**
 
-<sub>⭐ If this saves you money, star the repo so others can find it, and follow <a href="https://x.com/RitOnchain">@RitOnchain</a> for new free AI APIs almost every day.</sub><br/><br/><a href="https://oneclickaeo.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/oneclickaeo-supported-dark.png"><img alt="Supported by OneClick AEO" src="assets/sponsors/oneclickaeo-supported-light.png" width="100%"></picture></a>
+<sub>⭐ 如果这份清单帮你省了钱，给仓库点个 star 让更多人找到它，并关注 <a href="https://x.com/RitOnchain">@RitOnchain</a>，几乎每天都有新的免费 AI API。</sub><br/><br/><a href="https://oneclickaeo.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/oneclickaeo-supported-dark.png"><img alt="由 OneClick AEO 支持" src="assets/sponsors/oneclickaeo-supported-light.png" width="100%"></picture></a>
 
 </div>
 
 ---
 
-## ⚡ What is this?
+## ⚡ 这是什么？
 
-The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
+最完整、**逐一人工核实**的免费 AI API 清单，外加真正用起来所需的一切：base URL、模型 ID、真实限制、可直接复制的代码，以及 **Claude Code**、Cursor、Codex 和各大框架的配置方法。
 
-- 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
-- 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
-- 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
-- 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
-- 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
-- 🪦 **Honest about change**: 259 logged changes and a graveyard of 26 free tiers that ended
-- 🚫 **No resellers of closed models.** Nothing here hands out "free GPT/Claude" from a stolen or shared key.
+- 🔑 **89 家服务商**：32 家永久免费层、29 家额度可续、28 家一次性试用。**82 家免绑卡。**
+- 🧠 **458 条免费模型路线**（263 个不同模型）：对话、推理、编程、视觉、向量嵌入、语音、图像和视频
+- 🤖 **10 家服务商支持 Anthropic API**，可直接接入 **Claude Code**
+- 📄 **每家服务商都有专页**：免费内容、限制、注册门槛、base URL、全部模型 ID、curl + Python + Claude Code 代码片段
+- 🔁 **为故障切换而生**：同一模型最多在 15 个平台免费提供，附带一个可运行的路由器，撞到 429 自动轮换
+- 🪦 **对变化诚实**：259 条变更记录，以及 26 个已终止免费层的墓园
+- 🚫 **没有闭源模型的转卖。** 这里没有任何靠盗用或共享密钥提供的「免费 GPT/Claude」。
 
 > [!TIP]
-> **Fastest path:** grab a free key from [Google AI Studio](providers/google-ai-studio.md), [Groq](providers/groq.md) or [OpenRouter](providers/openrouter.md) (no card, 2 minutes), then run [`examples/python/basic.py`](examples/python/basic.py). Want zero sign-up? [BlockRun](providers/blockrun.md) and [Kilo AI Gateway](providers/kilo-ai-gateway.md) work with **no account at all**.
+> **最快路径：** 去 [Google AI Studio](providers/google-ai-studio.md)、[Groq](providers/groq.md) 或 [OpenRouter](providers/openrouter.md) 领一个免费密钥（免绑卡，2 分钟），然后运行 [`examples/python/basic.py`](examples/python/basic.py)。想完全不注册？[BlockRun](providers/blockrun.md) 和 [Kilo AI Gateway](providers/kilo-ai-gateway.md) **连账号都不需要**就能用。
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude:_build_my_free_AI_stack-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-free-ai-apis%20%2C%20a%20verified%20list%20of%2089%20free%20AI%20API%20providers.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%27m%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20verify%20a%20phone%29.%20Then%20pick%20my%20best%203%20free%20providers%20from%20that%20list%20with%20a%20failover%20order%2C%20tell%20me%20exactly%20where%20to%20get%20each%20key%2C%20and%20give%20me%20one%20Python%20file%20that%20calls%20them%20with%20automatic%20fallback%20on%20HTTP%20429.)
 
 ---
 
-## 🧭 Pick your path
+## 🧭 选你的路
 
-| I want… | Start with | Then |
+| 我想要… | 从这里开始 | 然后看 |
 |---|---|---|
-| 🚀 **A free key in 2 minutes** | [Quickstart](guides/quickstart.md) | [Choosing a provider](guides/choosing-a-provider.md) |
-| 🤖 **Free models inside Claude Code** | [Claude Code with free models](guides/claude-code-with-free-models.md) | [Anthropic-compatible providers](providers/anthropic-compatible.md) |
-| 🛠️ **Cursor / Codex / OpenCode / Cline** | [Coding tools setup](tools/coding-tools.md) | [Failover & rate limits](guides/failover-and-rate-limits.md) |
-| 🧱 **To build an app or agent** | [Frameworks](guides/frameworks.md) | [Python examples](examples/README.md) |
-| 💳 **No card, no phone, no hassle** | [No-card providers](providers/no-card.md) | [Permanent free tiers](providers/permanent-free.md) |
-| 🔢 **Embeddings / RAG for free** | [Embedding models](models/embeddings.md) | [Privacy & commercial use](guides/privacy-and-commercial-use.md) |
-| 🔒 **Unlimited & private** | [Local & self-hosted](local/README.md) | [Claude Code offline](guides/claude-code-with-free-models.md#option-c-fully-local-and-offline) |
-| 🇪🇺 **EU hosting / GDPR** | [OVH AI Endpoints](providers/ovh-ai-endpoints.md) · [Munito](providers/munito.md) · [Regolo](providers/regolo-ai.md) | [Privacy guide](guides/privacy-and-commercial-use.md) |
+| 🚀 **2 分钟拿到免费密钥** | [快速上手](guides/quickstart.md) | [如何选服务商](guides/choosing-a-provider.md) |
+| 🤖 **在 Claude Code 里用免费模型** | [Claude Code 配免费模型](guides/claude-code-with-free-models.md) | [支持 Anthropic API 的服务商](providers/anthropic-compatible.md) |
+| 🛠️ **Cursor / Codex / OpenCode / Cline** | [编程工具配置](tools/coding-tools.md) | [故障切换与速率限制](guides/failover-and-rate-limits.md) |
+| 🧱 **做一个应用或智能体** | [框架](guides/frameworks.md) | [Python 示例](examples/README.md) |
+| 💳 **免绑卡、免手机号、省事** | [免绑卡服务商](providers/no-card.md) | [永久免费层](providers/permanent-free.md) |
+| 🔢 **免费向量嵌入 / RAG** | [向量嵌入模型](models/embeddings.md) | [隐私与商业使用](guides/privacy-and-commercial-use.md) |
+| 🔒 **不限量且私密** | [本地与自托管](local/README.md) | [Claude Code 离线使用](guides/claude-code-with-free-models.md#option-c-fully-local-and-offline) |
+| 🇪🇺 **欧盟托管 / GDPR** | [OVH AI Endpoints](providers/ovh-ai-endpoints.md) · [Munito](providers/munito.md) · [Regolo](providers/regolo-ai.md) | [隐私指南](guides/privacy-and-commercial-use.md) |
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20README.md%2C%20data%2Fproviders.json%20and%20guides%2Fchoosing-a-provider.md.%20Ask%20me%203%20quick%20questions%20%28what%20I%20am%20building%2C%20my%20country%2C%20whether%20I%20can%20add%20a%20card%20or%20phone%29%20one%20at%20a%20time%2C%20then%20recommend%20my%20best%203%20free%20providers%20with%20a%20failover%20order%2C%20and%20write%20me%20a%20working%20.env%20and%20a%20Python%20client%20that%20rotates%20between%20them.&repo=RitOnchain%2Fawesome-free-ai-apis)
 
-<sub>☝️ Opens this repo in Claude Code. Claude reads every provider and builds you a personal free-API stack with working code.</sub>
+<sub>☝️ 在 Claude Code 中打开本仓库。Claude 会读完每家服务商，为你搭一套专属的免费 API 组合，附带可运行代码。</sub>
 
 ---
 
-## 🏆 Best picks by need
+## 🏆 按需求精选
 
-| If you want… | Use | Sign-up | Free models |
+| 如果你想要… | 用这个 | 注册 | 免费模型 |
 |---|---|---|---|
-| **Best all-rounder (long context, images)** | [Google AI Studio](providers/google-ai-studio.md) | No card | Gemini 3.8 Flash, Gemini 3 Flash Preview, Gemini 3.1 Flash-Lite |
-| **Fastest responses** | [Groq](providers/groq.md) | No card | GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B |
-| **Many free models behind one key** | [OpenRouter](providers/openrouter.md) | No card | Gemma 4 31B IT, Gemma 4 26B A4B IT, Nemotron 3.5 Super VL |
-| **Large open models (GLM, Mistral Large, Nemotron)** | [NVIDIA NIM](providers/nvidia-nim.md) | Phone check | GLM-5.3 Flash, Gemma 4 31B IT, MiniMax M3.1 Flash |
-| **Try it with no account at all** | [Kilo AI Gateway](providers/kilo-ai-gateway.md) | No card | Nemotron 3.5 Super VL, Nemotron 3 Ultra 550B A55B, Nemotron 3.5… |
-| **Claude Code (native Anthropic endpoint)** | [Z.AI (GLM)](providers/z-ai.md) | Email sign-up | GLM-4.6V-Flash (vision), GLM-4.5-Flash, GLM-4.7-Flash |
-| **Text, image and speech models in one free plan** | [Cloudflare Workers AI](providers/cloudflare-workers-ai.md) | No card | GPT OSS 120B, Qwen3.8 27B, GLM 4.7 Flash |
-| **Hosted in the EU** | [OVH AI Endpoints](providers/ovh-ai-endpoints.md) | Email sign-up | GPT OSS 120B, Qwen3.8 27B, Gemma 4 26B A4B |
-| **Unlimited and private (runs on your computer)** | [Ollama](local/README.md) | No card | GPT-OSS 120B, Qwen3.8 27B, GPT-OSS 20B |
+| **最佳全能选手（长上下文、图像）** | [Google AI Studio](providers/google-ai-studio.md) | 免绑卡 | Gemini 3.8 Flash、Gemini 3 Flash Preview、Gemini 3.1 Flash-Lite |
+| **响应最快** | [Groq](providers/groq.md) | 免绑卡 | GPT-OSS 120B、Qwen3.8 27B、GPT-OSS 20B |
+| **一个密钥用很多免费模型** | [OpenRouter](providers/openrouter.md) | 免绑卡 | Gemma 4 31B IT、Gemma 4 26B A4B IT、Nemotron 3.5 Super VL |
+| **大型开源模型（GLM、Mistral Large、Nemotron）** | [NVIDIA NIM](providers/nvidia-nim.md) | 手机号验证 | GLM-5.3 Flash、Gemma 4 31B IT、MiniMax M3.1 Flash |
+| **连账号都没有就能试** | [Kilo AI Gateway](providers/kilo-ai-gateway.md) | 免绑卡 | Nemotron 3.5 Super VL、Nemotron 3 Ultra 550B A55B、Nemotron 3.5… |
+| **Claude Code（原生 Anthropic 端点）** | [Z.AI (GLM)](providers/z-ai.md) | 邮箱注册 | GLM-4.6V-Flash（视觉）、GLM-4.5-Flash、GLM-4.7-Flash |
+| **一个免费计划含文本、图像、语音模型** | [Cloudflare Workers AI](providers/cloudflare-workers-ai.md) | 免绑卡 | GPT OSS 120B、Qwen3.8 27B、GLM 4.7 Flash |
+| **托管在欧盟** | [OVH AI Endpoints](providers/ovh-ai-endpoints.md) | 邮箱注册 | GPT OSS 120B、Qwen3.8 27B、Gemma 4 26B A4B |
+| **不限量且私密（在自己电脑上跑）** | [Ollama](local/README.md) | 免绑卡 | GPT-OSS 120B、Qwen3.8 27B、GPT-OSS 20B |
 
 ---
 
-## 🟢 Permanent free tiers (32)
+## 🟢 永久免费层（32 家）
 
-Ongoing free access with rate limits that **reset**. These are the ones to build on.
+长期免费使用，速率限制会**重置**。这些是适合长期依赖的。
 
-<sub>**Sign-up:** 🔓 no account · ✉️ email/OAuth only · 📱 phone verification · 💳 card on file (usually not charged). **Anthropic API** = works with Claude Code directly. 🆕 = added this month.</sub>
+<sub>**注册方式：** 🔓 无需账号 · ✉️ 仅邮箱/OAuth · 📱 手机号验证 · 💳 需绑卡（通常不扣费）。**Anthropic API** = 可直接配合 Claude Code 使用。🆕 = 本月新增。</sub>
 
-| Provider | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models |
+| 服务商 | 免费内容 | 限制 | 注册 | OpenAI API | Anthropic API | 免费模型数 |
 |---|---|---|---|---|---|---|
-| [OVH AI Endpoints](providers/ovh-ai-endpoints.md) | 26 free models, no card | 2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go) | ✉️ Email | ✅ | — | 26 |
-| [Cloudflare Workers AI](providers/cloudflare-workers-ai.md) | 16 free models, no card | Varies by model · 10,000 neurons/day | ✉️ Email | ✅ | — | 16 |
-| [Kilo AI Gateway](providers/kilo-ai-gateway.md) | 11 free models, no card | 200 requests/hour per IP on free models (anonymous use allowed) · Default free… | ✉️ Email | ✅ | — | 11 |
-| [Cohere](providers/cohere.md) | 10 free models, no card | 20 requests/minute · 1,000 API calls/month (trial key) | ✉️ Email | ✅ | — | 10 |
-| [BlockRun](providers/blockrun.md) 🆕 | 9 open models free with no key, no sign-up and no wallet | No published cap | 🔓 No account | ✅ | — | 9 |
-| [Google AI Studio](providers/google-ai-studio.md) | 8 free models, no card | Varies by model (per-model limits are now shown only inside AI Studio) ·… | ✉️ Email | ✅ | — | 8 |
-| [Merkium](providers/merkium.md) 🆕 | All of Merkium's own models are available through the API at no charge | 30 requests/minute per API key (HTTP 429 with Retry-After) | ✉️ Email | ✅ | — | 7 |
-| [Groq](providers/groq.md) | 6 free models, no card | 30 RPM; 8K TPM on most chat models (varies by model) · 1,000 requests/day and… | ✉️ Email | ✅ | — | 6 |
-| [LLM.kiwi](providers/llm-kiwi.md) | 5 free models, no card | Baseline rate limits (figures not published) | ✉️ Email | ✅ | — | 5 |
-| [NovAI](providers/novai.md) 🆕 | 5 free models (text, vision, image, video) with a daily call cap | 5 requests/minute · 10 free-model calls/day (5 free video generations/day),… | ✉️ Email | ✅ | — | 5 |
-| [Pollinations.ai](providers/pollinations-ai.md) | 5 free models, no card | API key required (anonymous access removed); no card · Free usage paid from… | ✉️ Email | ✅ | — | 5 |
-| [AI Horde (OpenAI-compatible front)](providers/ai-horde.md) | 4 free models, no card | Queue-based; anonymous requests have the lowest priority, registered users… | ✉️ Email | ✅ | — | 4 |
-| [SEA-LION API](providers/sea-lion-api.md) | 4 free models, no card | 10 requests/minute per user (increase on request: sealion@aisingapore.org) | ✉️ Email | ✅ | — | 4 |
-| [Agnes AI](providers/agnes-ai.md) | 3 free models, no card | About 30 RPM per account (video 2 RPM), per third-party listings | ✉️ Email | ✅ | — | 3 |
-| [Aion Labs](providers/aion-labs.md) | 3 free models, no card | Daily free credit allowance (amount not published by Aion Labs) | ✉️ Email | ✅ | — | 3 |
-| [FreeInference](providers/freeinference.md) | 3 free models, no card | No published daily cap | ✉️ Email | ✅ | ✅ | 3 |
-| [Logfare](providers/logfare.md) 🆕 | Free standard-tier models with fair-use limits | Fair-use limits (figures not published) | ✉️ Email | ✅ | ✅ | 3 |
-| [NLP Cloud](providers/nlp-cloud.md) | Free plan with limited throughput, no card | Variable, very limited throughput; 2 parallel requests | ✉️ Email | ✅ | — | 3 |
-| [Z.AI (GLM)](providers/z-ai.md) | 3 free models, no card | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) | ✉️ Email | ✅ | ✅ | 3 |
-| [Kado](providers/kado.md) | 2 free models, no card | 60 requests/min and 5 concurrent requests per end user · 1,000 requests per… | ✉️ Email | ✅ | — | 2 |
-| [OpenTyphoon (Typhoon API)](providers/opentyphoon.md) | 2 free models, no card | 5 requests/second, 200 RPM (text models); 20 RPM for OCR · No daily cap… | ✉️ Email | ✅ | — | 2 |
-| [Plugsky](providers/plugsky.md) | 2 free models, no card | 30 RPM · 500 requests/day (about 100/day for accounts created from 2 Nov 2026) | ✉️ Email | ✅ | — | 2 |
-| [KRAFTON Raon](providers/krafton-raon.md) 🆕 | Raon-1 mini API is free for a limited time | Not published | ✉️ Email | ✅ | — | 1 |
-| [Mixlayer](providers/mixlayer.md) | 1 free model, no card | Per-organization, per-model RPM/TPM (values shown in console only) | ✉️ Email | ✅ | — | 1 |
-| [Routeway](providers/routeway.md) | 1 free model, no card | 5 RPM on :free models · 200 requests/day | ✉️ Email | ✅ | — | 1 |
-| [ModelScope](providers/modelscope.md) | 21 free models, no card | Concurrency limited dynamically according to platform load · Counted in… | 📱 Phone | ✅ | — | 21 |
-| [NVIDIA NIM](providers/nvidia-nim.md) | No published credit amount: free, rate-limited trial endpoints for… | ~40 RPM (varies per model, not published) | 📱 Phone | ✅ | — | 16 |
-| [SiliconFlow](providers/siliconflow.md) | $1; Duration: One-time (starter credit for all accounts) | Fixed limits on free models, shown in the console after login | 📱 Phone | ✅ | — | 7 |
-| [Zhipu BigModel (China)](providers/zhipu-bigmodel.md) | 6 free models, no card | Low concurrency on free Flash models (GLM-4.7-Flash reported at 1 concurrent… | 📱 Phone | ✅ | — | 6 |
-| [iFlytek Spark Lite](providers/iflytek-spark-lite.md) | 1 free model, no card | Not published | 📱 Phone | ✅ | — | 1 |
-| [SenseNova (SenseTime)](providers/sensenova.md) | 1 free model, no card | Not published | 📱 Phone | ✅ | — | 1 |
-| [Nous Portal](providers/nous-portal.md) | $0 plan, but a payment method is required at sign-up (Stripe $0… | Standard rate limits (figures not published) · Free models only (no monthly… | 💳 Card | ✅ | — | 4 |
+| [OVH AI Endpoints](providers/ovh-ai-endpoints.md) | 26 个免费模型，免绑卡 | 每 IP 每模型 2 RPM（匿名，免费）；用密钥 400 RPM（按量付费） | ✉️ 邮箱 | ✅ | — | 26 |
+| [Cloudflare Workers AI](providers/cloudflare-workers-ai.md) | 16 个免费模型，免绑卡 | 视模型而定 · 10,000 neurons/天 | ✉️ 邮箱 | ✅ | — | 16 |
+| [Kilo AI Gateway](providers/kilo-ai-gateway.md) | 11 个免费模型，免绑卡 | 免费模型每 IP 200 次/小时（可匿名使用）· 默认免费… | ✉️ 邮箱 | ✅ | — | 11 |
+| [Cohere](providers/cohere.md) | 10 个免费模型，免绑卡 | 20 次/分钟 · 1,000 次 API 调用/月（试用密钥） | ✉️ 邮箱 | ✅ | — | 10 |
+| [BlockRun](providers/blockrun.md) 🆕 | 9 个开源模型免费，无需密钥、无需注册、无需钱包 | 未公布上限 | 🔓 无需账号 | ✅ | — | 9 |
+| [Google AI Studio](providers/google-ai-studio.md) | 8 个免费模型，免绑卡 | 视模型而定（各模型限制现在只在 AI Studio 内显示）·… | ✉️ 邮箱 | ✅ | — | 8 |
+| [Merkium](providers/merkium.md) 🆕 | Merkium 自家全部模型均可通过 API 免费使用 | 每 API 密钥 30 次/分钟（HTTP 429，带 Retry-After） | ✉️ 邮箱 | ✅ | — | 7 |
+| [Groq](providers/groq.md) | 6 个免费模型，免绑卡 | 30 RPM；多数对话模型 8K TPM（视模型而定）· 1,000 次/天及… | ✉️ 邮箱 | ✅ | — | 6 |
+| [LLM.kiwi](providers/llm-kiwi.md) | 5 个免费模型，免绑卡 | 基础速率限制（未公布具体数值） | ✉️ 邮箱 | ✅ | — | 5 |
+| [NovAI](providers/novai.md) 🆕 | 5 个免费模型（文本、视觉、图像、视频），有每日调用上限 | 5 次/分钟 · 免费模型 10 次调用/天（免费视频生成 5 次/天），… | ✉️ 邮箱 | ✅ | — | 5 |
+| [Pollinations.ai](providers/pollinations-ai.md) | 5 个免费模型，免绑卡 | 需 API 密钥（匿名访问已取消）；免绑卡 · 免费额度来自… | ✉️ 邮箱 | ✅ | — | 5 |
+| [AI Horde（OpenAI 兼容前端）](providers/ai-horde.md) | 4 个免费模型，免绑卡 | 排队制；匿名请求优先级最低，注册用户… | ✉️ 邮箱 | ✅ | — | 4 |
+| [SEA-LION API](providers/sea-lion-api.md) | 4 个免费模型，免绑卡 | 每用户 10 次/分钟（可申请提高：sealion@aisingapore.org） | ✉️ 邮箱 | ✅ | — | 4 |
+| [Agnes AI](providers/agnes-ai.md) | 3 个免费模型，免绑卡 | 每账号约 30 RPM（视频 2 RPM），据第三方收录 | ✉️ 邮箱 | ✅ | — | 3 |
+| [Aion Labs](providers/aion-labs.md) | 3 个免费模型，免绑卡 | 每日免费额度（Aion Labs 未公布金额） | ✉️ 邮箱 | ✅ | — | 3 |
+| [FreeInference](providers/freeinference.md) | 3 个免费模型，免绑卡 | 未公布每日上限 | ✉️ 邮箱 | ✅ | ✅ | 3 |
+| [Logfare](providers/logfare.md) 🆕 | 标准层模型免费，合理使用限制 | 合理使用限制（未公布具体数值） | ✉️ 邮箱 | ✅ | ✅ | 3 |
+| [NLP Cloud](providers/nlp-cloud.md) | 免费计划，吞吐量有限，免绑卡 | 不定，吞吐量非常有限；2 个并行请求 | ✉️ 邮箱 | ✅ | — | 3 |
+| [Z.AI (GLM)](providers/z-ai.md) | 3 个免费模型，免绑卡 | 约 1 次/秒（Flash 模型）· 约 1,000 次/天（Flash 层） | ✉️ 邮箱 | ✅ | ✅ | 3 |
+| [Kado](providers/kado.md) | 2 个免费模型，免绑卡 | 每终端用户 60 次/分钟、5 个并发请求 · 每…1,000 次 | ✉️ 邮箱 | ✅ | — | 2 |
+| [OpenTyphoon (Typhoon API)](providers/opentyphoon.md) | 2 个免费模型，免绑卡 | 5 次/秒、200 RPM（文本模型）；OCR 20 RPM · 无每日上限… | ✉️ 邮箱 | ✅ | — | 2 |
+| [Plugsky](providers/plugsky.md) | 2 个免费模型，免绑卡 | 30 RPM · 500 次/天（2026 年 11 月 2 日后注册的账号约 100 次/天） | ✉️ 邮箱 | ✅ | — | 2 |
+| [KRAFTON Raon](providers/krafton-raon.md) 🆕 | Raon-1 mini API 限时免费 | 未公布 | ✉️ 邮箱 | ✅ | — | 1 |
+| [Mixlayer](providers/mixlayer.md) | 1 个免费模型，免绑卡 | 按组织、按模型的 RPM/TPM（数值仅在控制台显示） | ✉️ 邮箱 | ✅ | — | 1 |
+| [Routeway](providers/routeway.md) | 1 个免费模型，免绑卡 | :free 模型 5 RPM · 200 次/天 | ✉️ 邮箱 | ✅ | — | 1 |
+| [ModelScope（魔搭）](providers/modelscope.md) | 21 个免费模型，免绑卡 | 并发根据平台负载动态限制 · 按…计数 | 📱 手机号 | ✅ | — | 21 |
+| [NVIDIA NIM](providers/nvidia-nim.md) | 未公布额度金额：免费、带速率限制的试用端点，面向… | 约 40 RPM（视模型而定，未公布） | 📱 手机号 | ✅ | — | 16 |
+| [SiliconFlow（硅基流动）](providers/siliconflow.md) | $1；有效期：一次性（所有账号的初始额度） | 免费模型有固定限制，登录后在控制台显示 | 📱 手机号 | ✅ | — | 7 |
+| [智谱 BigModel（中国）](providers/zhipu-bigmodel.md) | 6 个免费模型，免绑卡 | 免费 Flash 模型并发较低（据报 GLM-4.7-Flash 为 1 并发… | 📱 手机号 | ✅ | — | 6 |
+| [iFlytek Spark Lite（讯飞星火 Lite）](providers/iflytek-spark-lite.md) | 1 个免费模型，免绑卡 | 未公布 | 📱 手机号 | ✅ | — | 1 |
+| [SenseNova（商汤日日新）](providers/sensenova.md) | 1 个免费模型，免绑卡 | 未公布 | 📱 手机号 | ✅ | — | 1 |
+| [Nous Portal](providers/nous-portal.md) | $0 计划，但注册时需提供付款方式（Stripe $0… | 标准速率限制（未公布具体数值）· 仅免费模型（无每月… | 💳 绑卡 | ✅ | — | 4 |
 
-<sub>Every provider name links to its page with base URL, all model IDs and copy-paste code. Full details: [all providers](providers/README.md).</sub>
+<sub>每个服务商名称都链接到其专页，含 base URL、全部模型 ID 和可直接复制的代码。完整详情：[全部服务商](providers/README.md)。</sub>
 
-## 🔁 Renewable credits (29)
+## 🔁 可续额度（29 家）
 
-A free allowance that **refills** every day, week or month.
+免费额度每隔一天、一周或一月**自动补充**。
 
-| Provider | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models |
+| 服务商 | 免费内容 | 限制 | 注册 | OpenAI API | Anthropic API | 免费模型数 |
 |---|---|---|---|---|---|---|
-| [OpenRouter](providers/openrouter.md) | 14 free models, no card | 20 requests/minute · 50 requests/day (up to 1000 with $10 topup) | ✉️ Email | ✅ | ✅ | 14 |
-| [MegaNova AI](providers/meganova-ai.md) | 10 free models, no card | Tier 1 (free): 20-200 RPM · Tier 1: 50-500 free-model requests/day (varies by… | ✉️ Email | ✅ | — | 10 |
-| [Vercel AI Gateway](providers/vercel-ai-gateway.md) | $5/month; Duration: Monthly (stops once you buy AI Gateway credits) | Lower per-model limits than the paid tier (429 on excess) · $5 monthly credit;… | ✉️ Email | ✅ | — | 10 |
-| [LLMTR](providers/llmtr.md) | 9 free models, no card | Per-model daily allowance (e.g. 200K tokens/day on dated previews) | ✉️ Email | ✅ | — | 9 |
-| [AIHubMix (free models)](providers/aihubmix.md) | 8 free models, no card | 5 RPM per account on most *-free routes · 100 requests/day and 1M tokens/day… | ✉️ Email | ✅ | ✅ | 8 |
-| [Requesty](providers/requesty.md) | 8 free models, no card | 20 RPM on free models (60 RPM for paying orgs) · 200 requests/day (new orgs) /… | ✉️ Email | ✅ | — | 8 |
-| [Hanzo AI](providers/hanzo-ai.md) | 5 free models, no card | 50 requests/day (provider's published figure) | ✉️ Email | ✅ | — | 5 |
-| [Inpherio](providers/inpherio.md) | 5 free models, no card | Up to 50 calls/hour per model (each model has its own limit); one free request… | ✉️ Email | ✅ | — | 5 |
-| [OrcaRouter](providers/orcarouter.md) | 5 free models, no card | 10 RPM without top-up (Hy4 preview: 50 RPM) · 50 requests/day without top-up… | ✉️ Email | ✅ | — | 5 |
-| [Runcrate (free inference)](providers/runcrate.md) | Free inference on selected open models (limits shown in the dashboard) | Not published | ✉️ Email | ✅ | — | 5 |
-| [BazaarLink](providers/bazaarlink.md) | 4 free models, no card | 10 RPM (20 RPM with any credit), 2 concurrent requests · 60 weighted units/day… | ✉️ Email | ✅ | — | 4 |
-| [Inferbase](providers/inferbase.md) | 4 free models, no card | 100 managed requests per day · $0.50 of managed model usage per day; 5,000… | ✉️ Email | ✅ | — | 4 |
-| [BeatAPI](providers/beatapi.md) 🆕 | 3 free text models for a limited time, no top-up needed | 1 successful free request/minute before the first top-up (up to 10 after) ·… | ✉️ Email | ✅ | — | 3 |
-| [Kiosapi.id](providers/kiosapi-id.md) | 3 free models, no card | 5 requests/minute (free models) · 50 requests/day per account shared across… | ✉️ Email | ✅ | — | 3 |
-| [Token Harbor](providers/token-harbor.md) | 3 free models, no card | 60 requests/min and 1,800/hour per account (100/min, 3,000/hour per IP) · Free… | ✉️ Email | ✅ | ✅ | 3 |
-| [AnyAPI](providers/anyapi.md) 🆕 | Free plan: 100K AnyTokens per day plus all models marked (free) | Limited API calls on the Free plan (figures not published) · 100K AnyTokens/day | ✉️ Email | ✅ | — | 2 |
-| [SimpleLLM](providers/simplellm.md) | 2 free models, no card | Account-specific (read via GET /v1/rate-limit) · Free-model hourly/daily… | ✉️ Email | ✅ | — | 2 |
-| [CheapLLM](providers/cheapllm.md) | Free daily allowance on DeepSeek V4.1 Flash 1017 (amount not… | No per-key RPM/TPM cap; one request at a time per account | ✉️ Email | ✅ | — | 1 |
-| [Synap](providers/synap.md) 🆕 | Daily free token allowance on Qwen3 Coder 30B, served on its own GPUs | 10 requests/minute per key; max 4,096 output tokens per request · 100K tokens… | ✉️ Email | ✅ | — | 1 |
-| [Zro (MoonMath)](providers/zro.md) | 1 free model, no card | Daily usage allowance (amount not published) · Resets every day (Flash models… | ✉️ Email | ✅ | — | 1 |
-| [Bytez](providers/bytez.md) | $1 of free credit every 4 weeks (each grant expires after 4 weeks) | 1 concurrent request (open models); 10 requests/second (closed models) ·… | ✉️ Email | ✅ | — | — |
-| [AMD Radeon Cloud (Token Factory)](providers/amd-radeon-cloud.md) | 7 free models, no card | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests… | 📱 Phone | ✅ | — | 7 |
-| [Munito AI](providers/munito.md) 🆕 | Free tier for new accounts with a verified phone number, when… | Daily free allowance (amount not published on the pricing page) | 📱 Phone | ✅ | ✅ | 5 |
-| [Gonka Broker](providers/gonka-broker.md) | 3 free models, no card | Network limits (see docs.gonkabroker.com Limits & Quotas) · Monthly free token… | 📱 Phone | ✅ | ✅ | 3 |
-| [Moark (Gitee AI)](providers/moark.md) | 3 free models, no card | 100 free calls/day per user (free experience access token) | 📱 Phone | ✅ | ✅ | 3 |
-| [Sail Research](providers/sail-research.md) | $5 free credits every month (payment method attached); Duration:… | Not published | 💳 Card | ✅ | — | 6 |
-| [IBM watsonx.ai (Lite plan)](providers/ibm-watsonx-ai.md) | 5 free models | About 2 requests/second (Lite) · 300,000 tokens/month + 20 CUH/month | 💳 Card | — | — | 5 |
-| [Modal](providers/modal.md) | Monthly free compute credits on the Starter plan (amount on… | No per-token quota; Starter allows up to 10 concurrent GPUs | 💳 Card | — | — | 5 |
-| [AxForge](providers/axforge.md) | 3M free serverless tokens every 30 days (launch offer; $0 card check) | 120 calls/minute per key for each kind of call; 1 concurrent call on free… | 💳 Card | ✅ | — | 4 |
+| [OpenRouter](providers/openrouter.md) | 14 个免费模型，免绑卡 | 20 次/分钟 · 50 次/天（充值 $10 后最高 1000 次/天） | ✉️ 邮箱 | ✅ | ✅ | 14 |
+| [MegaNova AI](providers/meganova-ai.md) | 10 个免费模型，免绑卡 | Tier 1（免费）：20-200 RPM · Tier 1：免费模型 50-500 次/天（视…而定 | ✉️ 邮箱 | ✅ | — | 10 |
+| [Vercel AI Gateway](providers/vercel-ai-gateway.md) | $5/月；有效期：按月（一旦购买 AI Gateway 额度即停止） | 各模型限制低于付费层（超限返回 429）· 每月 $5 额度；… | ✉️ 邮箱 | ✅ | — | 10 |
+| [LLMTR](providers/llmtr.md) | 9 个免费模型，免绑卡 | 各模型每日额度（如带日期的预览版 200K token/天） | ✉️ 邮箱 | ✅ | — | 9 |
+| [AIHubMix（免费模型）](providers/aihubmix.md) | 8 个免费模型，免绑卡 | 多数 *-free 路线每账号 5 RPM · 100 次/天、1M token/天… | ✉️ 邮箱 | ✅ | ✅ | 8 |
+| [Requesty](providers/requesty.md) | 8 个免费模型，免绑卡 | 免费模型 20 RPM（付费组织 60 RPM）· 200 次/天（新组织）/… | ✉️ 邮箱 | ✅ | — | 8 |
+| [Hanzo AI](providers/hanzo-ai.md) | 5 个免费模型，免绑卡 | 50 次/天（服务商公布数值） | ✉️ 邮箱 | ✅ | — | 5 |
+| [Inpherio](providers/inpherio.md) | 5 个免费模型，免绑卡 | 每模型最高 50 次调用/小时（各模型限制不同）；一次免费请求… | ✉️ 邮箱 | ✅ | — | 5 |
+| [OrcaRouter](providers/orcarouter.md) | 5 个免费模型，免绑卡 | 未充值 10 RPM（Hy4 预览版：50 RPM）· 未充值 50 次/天… | ✉️ 邮箱 | ✅ | — | 5 |
+| [Runcrate（免费推理）](providers/runcrate.md) | 指定开源模型免费推理（限制在仪表盘显示） | 未公布 | ✉️ 邮箱 | ✅ | — | 5 |
+| [BazaarLink](providers/bazaarlink.md) | 4 个免费模型，免绑卡 | 10 RPM（有任意额度时 20 RPM）、2 个并发请求 · 60 加权单位/天… | ✉️ 邮箱 | ✅ | — | 4 |
+| [Inferbase](providers/inferbase.md) | 4 个免费模型，免绑卡 | 每天 100 次托管请求 · 每天 $0.50 托管模型用量；5,000… | ✉️ 邮箱 | ✅ | — | 4 |
+| [BeatAPI](providers/beatapi.md) 🆕 | 3 个免费文本模型，限时提供，无需充值 | 首次充值前 1 次成功免费请求/分钟（充值后最高 10 次）·… | ✉️ 邮箱 | ✅ | — | 3 |
+| [Kiosapi.id](providers/kiosapi-id.md) | 3 个免费模型，免绑卡 | 5 次/分钟（免费模型）· 每账号 50 次/天，全部…共享 | ✉️ 邮箱 | ✅ | — | 3 |
+| [Token Harbor](providers/token-harbor.md) | 3 个免费模型，免绑卡 | 每账号 60 次/分钟、1,800 次/小时（每 IP 100 次/分钟、3,000 次/小时）· 免费… | ✉️ 邮箱 | ✅ | ✅ | 3 |
+| [AnyAPI](providers/anyapi.md) 🆕 | 免费计划：每天 100K AnyTokens，外加所有标有 (free) 的模型 | 免费计划 API 调用有限（未公布具体数值）· 100K AnyTokens/天 | ✉️ 邮箱 | ✅ | — | 2 |
+| [SimpleLLM](providers/simplellm.md) | 2 个免费模型，免绑卡 | 按账号而定（通过 GET /v1/rate-limit 读取）· 免费模型每小时/每日… | ✉️ 邮箱 | ✅ | — | 2 |
+| [CheapLLM](providers/cheapllm.md) | DeepSeek V4.1 Flash 1017 每日免费额度（金额未… | 无每密钥 RPM/TPM 上限；每账号同时只能一个请求 | ✉️ 邮箱 | ✅ | — | 1 |
+| [Synap](providers/synap.md) 🆕 | Qwen3 Coder 30B 每日免费 token 额度，运行于自有 GPU | 每密钥 10 次/分钟；每请求最多 4,096 输出 token · 100K token… | ✉️ 邮箱 | ✅ | — | 1 |
+| [Zro (MoonMath)](providers/zro.md) | 1 个免费模型，免绑卡 | 每日用量额度（未公布金额）· 每天重置（Flash 模型… | ✉️ 邮箱 | ✅ | — | 1 |
+| [Bytez](providers/bytez.md) | 每 4 周 $1 免费额度（每笔发放 4 周后过期） | 1 个并发请求（开源模型）；10 次/秒（闭源模型）·… | ✉️ 邮箱 | ✅ | — | — |
+| [AMD Radeon Cloud (Token Factory)](providers/amd-radeon-cloud.md) | 7 个免费模型，免绑卡 | 每账号 20 RPM、每 API 密钥 30 RPM、每 IP 120 RPM、8 个并发请求… | 📱 手机号 | ✅ | — | 7 |
+| [Munito AI](providers/munito.md) 🆕 | 手机号验证的新账号免费层，条件为… | 每日免费额度（定价页未公布金额） | 📱 手机号 | ✅ | ✅ | 5 |
+| [Gonka Broker](providers/gonka-broker.md) | 3 个免费模型，免绑卡 | 网络限制（见 docs.gonkabroker.com 的 Limits & Quotas）· 每月免费 token… | 📱 手机号 | ✅ | ✅ | 3 |
+| [Moark (Gitee AI)](providers/moark.md) | 3 个免费模型，免绑卡 | 每用户 100 次免费调用/天（免费体验访问令牌） | 📱 手机号 | ✅ | ✅ | 3 |
+| [Sail Research](providers/sail-research.md) | 每月 $5 免费额度（需绑付款方式）；有效期：… | 未公布 | 💳 绑卡 | ✅ | — | 6 |
+| [IBM watsonx.ai（Lite 计划）](providers/ibm-watsonx-ai.md) | 5 个免费模型 | 约 2 次/秒（Lite）· 300,000 token/月 + 20 CUH/月 | 💳 绑卡 | — | — | 5 |
+| [Modal](providers/modal.md) | Starter 计划每月免费计算额度（金额见… | 无每 token 配额；Starter 最多 10 个并发 GPU | 💳 绑卡 | — | — | 5 |
+| [AxForge](providers/axforge.md) | 每 30 天 3M 免费无服务器 token（上线优惠；$0 绑卡验证） | 每密钥每类调用 120 次/分钟；免费…1 个并发调用 | 💳 绑卡 | ✅ | — | 4 |
 
 <details>
-<summary><b>🎁 One-time trial credits (28)</b>: click to expand</summary>
+<summary><b>🎁 一次性试用额度（28 家）</b>：点击展开</summary>
 
 <br/>
 
-A one-time credit or token grant for new accounts. Good for testing big models; not for production.
+新账号的一次性额度或 token 发放。适合测试大模型，不适合生产环境。
 
-| Provider | What's free | Limits | Sign-up | OpenAI API | Anthropic API | Free models |
+| 服务商 | 免费内容 | 限制 | 注册 | OpenAI API | Anthropic API | 免费模型数 |
 |---|---|---|---|---|---|---|
-| [Scaleway Generative APIs](providers/scaleway-generative-apis.md) | 1M tokens (+60 min audio transcription), all serverless models;… | Organization quota in tokens/minute (see console) | ✉️ Email | ✅ | — | 19 |
-| [UncensoredLabs](providers/uncensoredlabs.md) | Free trial access for new accounts (amount not published) | No daily quota published | ✉️ Email | ✅ | — | 8 |
-| [Baseten](providers/baseten.md) | Free credits for new accounts (amount not published) | 15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model | ✉️ Email | ✅ | — | 7 |
-| [BF16](providers/bf16.md) | Free starter credit for new accounts (amount not published) | 180 requests/minute, 3 concurrent requests | ✉️ Email | ✅ | — | 7 |
-| [Fireworks AI](providers/fireworks-ai.md) | Free starter credit for new accounts (amount no longer stated by… | 10 RPM (no payment method) / up to 6,000 RPM (with card + credits) | ✉️ Email | ✅ | — | 7 |
-| [AMD Token Lab](providers/amd-token-lab.md) | Free access through AMD Developer member perks (amount not published) | 20 requests/minute per key | ✉️ Email | ✅ | — | 6 |
-| [Baichuan AI](providers/baichuan-ai.md) | Trial credits for new accounts (terms not published) | Not published | ✉️ Email | ✅ | — | 6 |
-| [Regolo.ai](providers/regolo-ai.md) | 30-day trial, 1M tokens/day, no card; Duration: 30 days | 1M tokens per day during the 30-day trial | ✉️ Email | ✅ | — | 6 |
-| [Voyage AI (embeddings & rerankers)](providers/voyage-ai.md) | First 200M tokens free per model (voyage-4 family, rerank-2.5); 50M… | Reduced until a payment method is added (Tier 1 = 2000 RPM, 2M-16M TPM) | ✉️ Email | ✅ | — | 6 |
-| [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](providers/google-vertex-ai-express-mode.md) | Free-tier quota access, no billing account; Duration: Up to 90 days… | Gemini 2.5 models: 10 RPM; Gemini 3 models: dynamic limits · Free-tier quotas… | ✉️ Email | — | — | 5 |
-| [Jina AI (Embeddings / Reader API)](providers/jina-ai.md) | Free tokens on an auto-generated key (amount not stated on page);… | Free key: 100 RPM, 100K TPM (embeddings); IP limit 10,000 req/60s | ✉️ Email | ✅ | — | 5 |
-| [VLM Run Gateway](providers/vlm-run-gateway.md) | 100 free credits on sign-up (~$1, at $0.01/credit); Duration:… | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr ·… | ✉️ Email | ✅ | — | 5 |
-| [Qwen (Alibaba)](providers/qwen.md) | ~1M tokens per model, 90 days (Singapore; newer models only since… | 60 RPM | ✉️ Email | ✅ | — | 4 |
-| [Dahl Inference](providers/dahl-inference.md) | 100M free tokens (one-time launch promotion) | No daily cap: one-time 100M token promotion | ✉️ Email | ✅ | — | 3 |
-| [Friendli AI](providers/friendli-ai.md) | Trial credits at onboarding (amount not published); Duration: One-time | Tier 0: adaptive (60 RPM from Tier 1) | ✉️ Email | ✅ | — | 3 |
-| [Inception Labs](providers/inception-labs.md) | 100M tokens; Duration: One-time (new accounts) | 1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier) · No daily… | ✉️ Email | ✅ | — | 3 |
-| [Novita AI](providers/novita-ai.md) | No automatic sign-up credit; $10 per referral (both sides);… | 60 RPM | ✉️ Email | ✅ | — | 3 |
-| [Wallaby](providers/wallaby.md) 🆕 | $0.50 free trial credit, no card | Not published | ✉️ Email | ✅ | ✅ | 2 |
-| [HPC-AI Model APIs](providers/hpc-ai-model-apis.md) | $2 free voucher on signup ($4 with an invite code, per third-party… | Not published | ✉️ Email | ✅ | — | 1 |
-| [Cerebrium](providers/cerebrium.md) | No sign-up credit shown on the pricing page (Hobby plan: free… | Pay-per-second compute | ✉️ Email | — | — | — |
-| [Mixedbread](providers/mixedbread.md) 🆕 | $5 one-time credit on the free Starter plan, no card | Limited on Starter | ✉️ Email | ✅ | — | — |
-| [Replicate](providers/replicate.md) | Limited free runs on select models; Duration: One-time | Varies by model | ✉️ Email | — | — | — |
-| [Upstage](providers/upstage.md) | $10 sign-up credit (announced by Upstage; not shown on the pricing… | Per-second limits by usage tier (see upstage.ai/pricing) | ✉️ Email | ✅ | — | — |
-| [Hyperbolic](providers/hyperbolic.md) | $1 after phone verification (Free Tier); Duration: One-time | 300 requests/minute per API key | 📱 Phone | ✅ | — | 5 |
-| [Volcengine Ark (ByteDance Doubao)](providers/volcengine-ark.md) | Free trial token quota for new accounts (amount not published) | Up to 500 RPM and 1M TPM for the listed models (not guaranteed) | 📱 Phone | ✅ | — | 3 |
-| [Sarvam AI](providers/sarvam-ai.md) | INR 100 free credits on signup; Duration: One-time; credits do not… | Not published | 📱 Phone | ✅ | — | 2 |
-| [Cerebras](providers/cerebras.md) | $5 after adding a verified payment method (expires after 30 days);… | 5 RPM, 30K uncached / 90K total TPM, 1M tokens per hour and per day (Free… | 💳 Card | ✅ | — | 2 |
-| [Tencent Cloud TokenHub](providers/tencent-cloud-tokenhub.md) | 1M free tokens per language model, once per account per model;… | Not published | 💳 Card | ✅ | — | — |
+| [Scaleway Generative APIs](providers/scaleway-generative-apis.md) | 1M token（+60 分钟音频转写），全部无服务器模型；… | 组织配额（token/分钟，见控制台） | ✉️ 邮箱 | ✅ | — | 19 |
+| [UncensoredLabs](providers/uncensoredlabs.md) | 新账号免费试用（未公布金额） | 未公布每日配额 | ✉️ 邮箱 | ✅ | — | 8 |
+| [Baseten](providers/baseten.md) | 新账号免费额度（未公布金额） | 15 RPM（Basic 未验证）；120 RPM（Basic 已验证）；视模型而定 | ✉️ 邮箱 | ✅ | — | 7 |
+| [BF16](providers/bf16.md) | 新账号免费初始额度（未公布金额） | 180 次/分钟、3 个并发请求 | ✉️ 邮箱 | ✅ | — | 7 |
+| [Fireworks AI](providers/fireworks-ai.md) | 新账号免费初始额度（金额已不再由…说明 | 10 RPM（无付款方式）/ 最高 6,000 RPM（绑卡+额度） | ✉️ 邮箱 | ✅ | — | 7 |
+| [AMD Token Lab](providers/amd-token-lab.md) | 通过 AMD Developer 会员权益免费使用（未公布金额） | 每密钥 20 次/分钟 | ✉️ 邮箱 | ✅ | — | 6 |
+| [Baichuan AI（百川智能）](providers/baichuan-ai.md) | 新账号试用额度（未公布条款） | 未公布 | ✉️ 邮箱 | ✅ | — | 6 |
+| [Regolo.ai](providers/regolo-ai.md) | 30 天试用，1M token/天，免绑卡；有效期：30 天 | 30 天试用期内每天 1M token | ✉️ 邮箱 | ✅ | — | 6 |
+| [Voyage AI（向量嵌入与重排序）](providers/voyage-ai.md) | 每模型前 200M token 免费（voyage-4 系列、rerank-2.5）；50M… | 添加付款方式前限制较低（Tier 1 = 2000 RPM、2M-16M TPM） | ✉️ 邮箱 | ✅ | — | 6 |
+| [Google Vertex AI express mode (Gemini Enterprise Agent Platform)](providers/google-vertex-ai-express-mode.md) | 免费层配额，无需账单账号；有效期：最长 90 天… | Gemini 2.5 模型：10 RPM；Gemini 3 模型：动态限制 · 免费层配额… | ✉️ 邮箱 | — | — | 5 |
+| [Jina AI（向量嵌入 / Reader API）](providers/jina-ai.md) | 自动生成的密钥含免费 token（页面未说明金额）；… | 免费密钥：100 RPM、100K TPM（向量嵌入）；IP 限制 10,000 次请求/60 秒 | ✉️ 邮箱 | ✅ | — | 5 |
+| [VLM Run Gateway](providers/vlm-run-gateway.md) | 注册送 100 免费积分（约 $1，按 $0.01/积分）；有效期：… | 匿名：每 IP 10 次/分钟、30 次/小时；免费密钥：240 次/分钟、10,000 次/小时 ·… | ✉️ 邮箱 | ✅ | — | 5 |
+| [Qwen（阿里巴巴）](providers/qwen.md) | 每模型约 1M token，90 天（新加坡；仅较新模型，自…起 | 60 RPM | ✉️ 邮箱 | ✅ | — | 4 |
+| [Dahl Inference](providers/dahl-inference.md) | 100M 免费 token（一次性上线推广） | 无每日上限：一次性 100M token 推广 | ✉️ 邮箱 | ✅ | — | 3 |
+| [Friendli AI](providers/friendli-ai.md) | 入驻试用额度（未公布金额）；有效期：一次性 | Tier 0：自适应（Tier 1 起 60 RPM） | ✉️ 邮箱 | ✅ | — | 3 |
+| [Inception Labs](providers/inception-labs.md) | 100M token；有效期：一次性（新账号） | 1,000 RPM、1M 输入 token/分钟、100K 输出 token/分钟（免费层）· 无每日… | ✉️ 邮箱 | ✅ | — | 3 |
+| [Novita AI](providers/novita-ai.md) | 无自动注册额度；每邀请一人 $10（双方都有）；… | 60 RPM | ✉️ 邮箱 | ✅ | — | 3 |
+| [Wallaby](providers/wallaby.md) 🆕 | $0.50 免费试用额度，免绑卡 | 未公布 | ✉️ 邮箱 | ✅ | ✅ | 2 |
+| [HPC-AI Model APIs](providers/hpc-ai-model-apis.md) | 注册送 $2 免费券（用邀请码 $4，据第三方… | 未公布 | ✉️ 邮箱 | ✅ | — | 1 |
+| [Cerebrium](providers/cerebrium.md) | 定价页未显示注册额度（Hobby 计划：免费… | 按秒计费的计算资源 | ✉️ 邮箱 | — | — | — |
+| [Mixedbread](providers/mixedbread.md) 🆕 | 免费 Starter 计划含 $5 一次性额度，免绑卡 | Starter 计划有限制 | ✉️ 邮箱 | ✅ | — | — |
+| [Replicate](providers/replicate.md) | 指定模型有限次免费运行；有效期：一次性 | 视模型而定 | ✉️ 邮箱 | — | — | — |
+| [Upstage](providers/upstage.md) | $10 注册额度（Upstage 宣布；定价页未显示… | 按用量层级的每秒限制（见 upstage.ai/pricing） | ✉️ 邮箱 | ✅ | — | — |
+| [Hyperbolic](providers/hyperbolic.md) | 手机号验证后 $1（免费层）；有效期：一次性 | 每 API 密钥 300 次/分钟 | 📱 手机号 | ✅ | — | 5 |
+| [火山引擎方舟（字节跳动豆包）](providers/volcengine-ark.md) | 新账号免费试用 token 配额（未公布金额） | 所列模型最高 500 RPM、1M TPM（不保证） | 📱 手机号 | ✅ | — | 3 |
+| [Sarvam AI](providers/sarvam-ai.md) | 注册送 INR 100 免费额度；有效期：一次性；额度不… | 未公布 | 📱 手机号 | ✅ | — | 2 |
+| [Cerebras](providers/cerebras.md) | 添加已验证付款方式后 $5（30 天后过期）；… | 5 RPM、30K 未缓存 / 90K 总 TPM、每小时及每天 1M token（免费… | 💳 绑卡 | ✅ | — | 2 |
+| [腾讯云 TokenHub](providers/tencent-cloud-tokenhub.md) | 每语言模型 1M 免费 token，每账号每模型一次；… | 未公布 | 💳 绑卡 | ✅ | — | — |
 
 </details>
 
-🆕 **New this month:** [AnyAPI](providers/anyapi.md) · [NovAI](providers/novai.md) · [Synap](providers/synap.md) · [BlockRun](providers/blockrun.md) · [Merkium](providers/merkium.md) · [Munito AI](providers/munito.md) · [Logfare](providers/logfare.md) · [BeatAPI](providers/beatapi.md) · [KRAFTON Raon](providers/krafton-raon.md) · [Mixedbread](providers/mixedbread.md) · [Wallaby](providers/wallaby.md)
+🆕 **本月新增：** [AnyAPI](providers/anyapi.md) · [NovAI](providers/novai.md) · [Synap](providers/synap.md) · [BlockRun](providers/blockrun.md) · [Merkium](providers/merkium.md) · [Munito AI](providers/munito.md) · [Logfare](providers/logfare.md) · [BeatAPI](providers/beatapi.md) · [KRAFTON Raon](providers/krafton-raon.md) · [Mixedbread](providers/mixedbread.md) · [Wallaby](providers/wallaby.md)
 
 ---
 
-## 🤖 Free models in Claude Code
+## 🤖 在 Claude Code 中使用免费模型
 
-Claude Code talks to the Anthropic Messages API. These free providers expose one **natively**: set three variables and go.
+Claude Code 使用 Anthropic Messages API。以下免费服务商**原生**提供该 API：设置三个变量即可开用。
 
 ```bash
 export ANTHROPIC_BASE_URL="https://api.z.ai/api/anthropic"   # any URL from the table below
@@ -224,22 +224,22 @@ export ANTHROPIC_MODEL="glm-4.7-flash"
 claude
 ```
 
-| Provider | ANTHROPIC_BASE_URL | Free limits |
+| 服务商 | ANTHROPIC_BASE_URL | 免费限制 |
 |---|---|---|
-| [FreeInference](providers/freeinference.md) | `https://freeinference.org/anthropic` | No published daily cap |
-| [Logfare](providers/logfare.md) 🆕 | `https://logfare.ai` | Fair-use limits (figures not published) |
-| [Z.AI (GLM)](providers/z-ai.md) | `https://api.z.ai/api/anthropic` | ~1 request/second (Flash models) · ~1,000 requests/day (Flash tier) |
-| [OpenRouter](providers/openrouter.md) | `https://openrouter.ai/api` | 20 requests/minute · 50 requests/day (up to 1000 with $10 topup) |
+| [FreeInference](providers/freeinference.md) | `https://freeinference.org/anthropic` | 未公布每日上限 |
+| [Logfare](providers/logfare.md) 🆕 | `https://logfare.ai` | 合理使用限制（未公布具体数值） |
+| [Z.AI (GLM)](providers/z-ai.md) | `https://api.z.ai/api/anthropic` | 约 1 次/秒（Flash 模型）· 约 1,000 次/天（Flash 层） |
+| [OpenRouter](providers/openrouter.md) | `https://openrouter.ai/api` | 20 次/分钟 · 50 次/天（充值 $10 后最高 1000 次/天） |
 
-Every other provider works through a small proxy, and local models work fully offline: **[full Claude Code guide →](guides/claude-code-with-free-models.md)** · [all 10 Anthropic-compatible providers →](providers/anthropic-compatible.md)
+其他所有服务商都可通过一个小型代理接入，本地模型则可完全离线使用：**[Claude Code 完整指南 →](guides/claude-code-with-free-models.md)** · [全部 10 家支持 Anthropic API 的服务商 →](providers/anthropic-compatible.md)
 
 ---
 
-## 🧠 The most widely available free models
+## 🧠 最广泛可用的免费模型
 
-The same model on many hosts = free **failover**. [All 458 free models →](models/README.md) · [Full multi-provider table →](models/multi-provider.md)
+同一模型有多个平台提供 = 免费**故障切换**。[全部 458 个免费模型 →](models/README.md) · [多服务商完整表 →](models/multi-provider.md)
 
-| Model | # free providers | Max context | Vision |
+| 模型 | 免费服务商数 | 最大上下文 | 视觉 |
 |---|---|---|---|
 | **Qwen3.8 27B** | 15 | 262K | — |
 | **GLM 5.3 Flash** | 15 | 1M | — |
@@ -254,70 +254,70 @@ The same model on many hosts = free **failover**. [All 458 free models →](mode
 | **DeepSeek V4 Flash 0731** | 6 | — | — |
 | **DeepSeek V4.1 Flash 1017** | 6 | 1.1M | ✅ |
 
-**By type:** [👁️ Vision](models/vision.md) · [🔢 Embeddings & rerank](models/embeddings.md) · [🎙️ Speech & audio](models/speech-and-audio.md) · [🎨 Image & video](models/image-and-video.md)
+**按类型：** [👁️ 视觉](models/vision.md) · [🔢 向量嵌入与重排序](models/embeddings.md) · [🎙️ 语音与音频](models/speech-and-audio.md) · [🎨 图像与视频](models/image-and-video.md)
 
 ---
 
-## 💻 Unlimited and private: run it locally
+## 💻 不限量且私密：本地运行
 
-10 tools that give you an OpenAI-compatible server on `localhost`, with no limits and no sign-up: [Ollama](https://ollama.com/) · [LM Studio](https://lmstudio.ai/) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [GPT4All](https://gpt4all.io/) · [Jan.ai](https://jan.ai/) · [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) · [KoboldCpp](https://github.com/LostRuins/koboldcpp) · [llamafile](https://github.com/mozilla-ai/llamafile) · [Text Generation WebUI](https://github.com/oobabooga/textgen) · [BentoML](https://github.com/bentoml/BentoML). [Local guide →](local/README.md)
+10 个工具可在 `localhost` 上提供 OpenAI 兼容服务器，无限制、无需注册：[Ollama](https://ollama.com/) · [LM Studio](https://lmstudio.ai/) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [GPT4All](https://gpt4all.io/) · [Jan.ai](https://jan.ai/) · [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) · [KoboldCpp](https://github.com/LostRuins/koboldcpp) · [llamafile](https://github.com/mozilla-ai/llamafile) · [Text Generation WebUI](https://github.com/oobabooga/textgen) · [BentoML](https://github.com/bentoml/BentoML)。[本地运行指南 →](local/README.md)
 
 ---
 
-## 📚 Guides
+## 📚 指南
 
-| Guide | What you get |
+| 指南 | 你能得到什么 |
 |---|---|
-| [🚀 Quickstart](guides/quickstart.md) | Your first free API call in 2 minutes (Python, JS, curl) |
-| [🧭 Choosing a provider](guides/choosing-a-provider.md) | A decision tree: speed, context, privacy, region, card/phone |
-| [🤖 Claude Code with free models](guides/claude-code-with-free-models.md) | Native Anthropic endpoints, proxies for everything else, fully offline mode |
-| [🛠️ Coding tools](tools/coding-tools.md) | Cursor, Codex CLI, OpenCode, Claude Code: exact config |
-| [🧱 Frameworks](guides/frameworks.md) | LangChain, LlamaIndex, CrewAI, Pydantic AI, Vercel AI SDK, LiteLLM, n8n, Dify… |
-| [🔁 Failover & rate limits](guides/failover-and-rate-limits.md) | Beat HTTP 429: rotation, backoff, a LiteLLM router config |
-| [🔒 Privacy & commercial use](guides/privacy-and-commercial-use.md) | Who logs your prompts, who trains on them, what you can ship |
-| [❓ FAQ](guides/faq.md) | Is it really free? Why did my key stop working? And more |
-| [🧪 Examples](examples/README.md) | Runnable Python, Node and curl, including an automatic failover client |
+| [🚀 快速上手](guides/quickstart.md) | 2 分钟完成第一次免费 API 调用（Python、JS、curl） |
+| [🧭 如何选服务商](guides/choosing-a-provider.md) | 决策树：速度、上下文、隐私、地区、绑卡/手机号 |
+| [🤖 Claude Code 配免费模型](guides/claude-code-with-free-models.md) | 原生 Anthropic 端点、其余服务商的代理方案、完全离线模式 |
+| [🛠️ 编程工具](tools/coding-tools.md) | Cursor、Codex CLI、OpenCode、Claude Code：确切配置 |
+| [🧱 框架](guides/frameworks.md) | LangChain、LlamaIndex、CrewAI、Pydantic AI、Vercel AI SDK、LiteLLM、n8n、Dify… |
+| [🔁 故障切换与速率限制](guides/failover-and-rate-limits.md) | 应对 HTTP 429：轮换、退避、LiteLLM 路由配置 |
+| [🔒 隐私与商业使用](guides/privacy-and-commercial-use.md) | 谁会记录你的提示词、谁拿它训练、什么可以商用发布 |
+| [❓ 常见问题](guides/faq.md) | 真的免费吗？为什么我的密钥失效了？等等 |
+| [🧪 示例](examples/README.md) | 可运行的 Python、Node 和 curl 示例，包括自动故障切换客户端 |
 
 ---
 
-## 🪦 The graveyard
+## 🪦 墓园
 
-Free tiers die fast. **26 have ended**, most recently **Hetzner Inference API** (2026-12-08), **Arli AI** (2026-11-28), **Inferaft** (2026-11-26), **IteraCompute** (2026-11-25), **Ollama Cloud** (2026-11-21), **Mistral (La Plateforme)** (2026-11-21). [See them all →](changelog/graveyard.md) · [Full change log (259 entries) →](changelog/free-tier-changes.md)
+免费层说没就没。**已有 26 个终止**，最近的是 **Hetzner Inference API**（2026-12-08）、**Arli AI**（2026-11-28）、**Inferaft**（2026-11-26）、**IteraCompute**（2026-11-25）、**Ollama Cloud**（2026-11-21）、**Mistral (La Plateforme)**（2026-11-21）。[查看全部 →](changelog/graveyard.md) · [完整变更日志（259 条）→](changelog/free-tier-changes.md)
 
 ---
 
-## 🌐 More from @RitOnchain
+## 🌐 @RitOnchain 的其他作品
 
-| | What it is | Best pages |
+| | 这是什么 | 精选页面 |
 |---|---|---|
-| **[hft.md](https://hft.md/)** | Quant finance and the maths behind AI in interactive 3D: 21 lessons, 94 formulas, interview bank | [Course](https://hft.md/learn/) · [Formulas](https://hft.md/formulas/) · [Questions](https://hft.md/questions/) · [1,569 AI prompts](https://hft.md/prompts/) |
-| **[quants.md](https://quants.md/)** | The library of Claude Code components: MCP servers, skills, agents, hooks, commands | [MCP servers](https://quants.md/mcps/) · [Skills](https://quants.md/skills/) · [Agents](https://quants.md/agents/) · [Starter stacks](https://quants.md/collections/) |
-| **[awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** | Learn quant trading with Claude: 44 strategies, 13 runnable backtests, 100 prompts | [Learning map](https://github.com/RitOnchain/awesome-claude-trading/blob/main/learning-map/README.md) |
-| **[100x-claude-engineer](https://github.com/RitOnchain/100x-claude-engineer)** | A Claude Code plugin: code like a team of 100 senior engineers | [Install](https://github.com/RitOnchain/100x-claude-engineer#install) |
+| **[hft.md](https://hft.md/)** | 量化金融与 AI 背后的数学，交互式 3D 呈现：21 节课、94 个公式、面试题库 | [课程](https://hft.md/learn/) · [公式](https://hft.md/formulas/) · [题目](https://hft.md/questions/) · [1,569 条 AI 提示词](https://hft.md/prompts/) |
+| **[quants.md](https://quants.md/)** | Claude Code 组件库：MCP 服务器、技能、智能体、钩子、命令 | [MCP 服务器](https://quants.md/mcps/) · [技能](https://quants.md/skills/) · [智能体](https://quants.md/agents/) · [入门组合](https://quants.md/collections/) |
+| **[awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** | 用 Claude 学量化交易：44 个策略、13 个可运行回测、100 条提示词 | [学习地图](https://github.com/RitOnchain/awesome-claude-trading/blob/main/learning-map/README.md) |
+| **[100x-claude-engineer](https://github.com/RitOnchain/100x-claude-engineer)** | 一个 Claude Code 插件：像 100 名资深工程师的团队一样写代码 | [安装](https://github.com/RitOnchain/100x-claude-engineer#install) |
 
 ---
 
-## 🙌 Contribute
+## 🙌 参与贡献
 
-Found a new free API, a changed limit or a dead link? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose) or send a PR: edit one entry in [`data/providers.json`](data/providers.json), run `python scripts/build.py`, done. Rules in [CONTRIBUTING.md](CONTRIBUTING.md). In Claude Code, `/add-provider <url>` does it for you.
+发现新的免费 API、限制变更或失效链接？[提交 issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose) 或发 PR：在 [`data/providers.json`](data/providers.json) 中编辑一条记录，运行 `python scripts/build.py` 即可。规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。在 Claude Code 中，`/add-provider <url>` 可自动完成。
 
-## ⭐ Support
+## ⭐ 支持
 
-If this helped you, **star the repo** (it helps others find it) and **[follow @RitOnchain on 𝕏](https://x.com/intent/follow?screen_name=RitOnchain)** for new free AI APIs, models and Claude tricks almost every day.
+如果这份清单对你有帮助，**给仓库点 star**（能帮更多人找到它），并**[在 𝕏 上关注 @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**，几乎每天都有新的免费 AI API、模型和 Claude 技巧。
 
-## ⚖️ License & disclaimer
+## ⚖️ 许可与免责声明
 
-Code: MIT. Written content and data: CC BY 4.0. Share it, remix it, just credit **@RitOnchain** with a link back. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md). Free tiers change without notice; always check the provider's own terms before relying on one. Use free tiers fairly: please don't abuse them, or we all lose them.
+代码：MIT。文字内容与数据：CC BY 4.0。可以分享、可以再创作，只需署名 **@RitOnchain** 并附回链。见 [LICENSE](LICENSE) 和 [DISCLAIMER.md](DISCLAIMER.md)。免费层可能随时变更且不另行通知；依赖任何一家之前，请先查看服务商自己的条款。请合理使用免费层：不要滥用，否则大家都会失去它们。
 
-Unofficial community project. Not affiliated with or endorsed by Anthropic or any provider listed. Claude is a trademark of Anthropic, PBC; other names are trademarks of their owners.
+非官方社区项目。与 Anthropic 或清单中任何服务商均无关联，也未获其背书。Claude 是 Anthropic, PBC 的商标；其他名称为其各自所有者的商标。
 
 ---
 
 > [!TIP]
-> **Free limits change every week.** I post new free AI APIs, models and Claude tricks almost every day on 𝕏: **[follow @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**. Learn the maths behind AI and quant in 3D at **[hft.md](https://hft.md)** · Claude Code tools at **[quants.md](https://quants.md)**
+> **免费限制每周都在变。** 我几乎每天在 𝕏 上发布新的免费 AI API、模型和 Claude 技巧：**[关注 @RitOnchain](https://x.com/intent/follow?screen_name=RitOnchain)**。在 **[hft.md](https://hft.md)** 以 3D 形式学习 AI 与量化背后的数学 · Claude Code 工具见 **[quants.md](https://quants.md)**
 
-**[🏠 Home](README.md)** · **[🔑 Providers](providers/README.md)** · **[🧠 Models](models/README.md)** · **[🤖 Claude Code](guides/claude-code-with-free-models.md)** · **[🚀 Quickstart](guides/quickstart.md)** · **[💻 Local](local/README.md)** · **[🪦 Graveyard](changelog/graveyard.md)**
+**[🏠 首页](README.md)** · **[🔑 服务商](providers/README.md)** · **[🧠 模型](models/README.md)** · **[🤖 Claude Code](guides/claude-code-with-free-models.md)** · **[🚀 快速上手](guides/quickstart.md)** · **[💻 本地运行](local/README.md)** · **[🪦 墓园](changelog/graveyard.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-free-ai-apis?style=for-the-badge&logo=github&label=Star&color=D97757)](https://github.com/RitOnchain/awesome-free-ai-apis)
 
-<sub>Made by [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · Last verified 2026-12-10 · Found a change? [Open an issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
+<sub>作者 [@RitOnchain](https://x.com/RitOnchain) · [hft.md](https://hft.md) · [quants.md](https://quants.md) · 最后核实 2026-12-10 · 发现变更？[提交 issue](https://github.com/RitOnchain/awesome-free-ai-apis/issues/new/choose)</sub>
